@@ -26,17 +26,3 @@ for i in days:
 
 df["util"] = (df["dia_semana"].isin(weekday)).astype(int)
 df.to_csv("feriados_nacionais.csv",sep=';',encoding="utf-8-sig",index=False)
-
-
-
-
-
-
-
-
-
-
-
-
-
-# %%
